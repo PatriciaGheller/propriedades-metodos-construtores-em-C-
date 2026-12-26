@@ -1,0 +1,16 @@
+D:\Projetos\ExemploExplorando\bin\Debug\net11.0\ExemploExplorando.exe
+D:\Projetos\ExemploExplorando\bin\Debug\net11.0\ExemploExplorando.deps.json
+D:\Projetos\ExemploExplorando\bin\Debug\net11.0\ExemploExplorando.runtimeconfig.json
+D:\Projetos\ExemploExplorando\bin\Debug\net11.0\ExemploExplorando.runtimeconfig.dev.json
+D:\Projetos\ExemploExplorando\bin\Debug\net11.0\ExemploExplorando.dll
+D:\Projetos\ExemploExplorando\bin\Debug\net11.0\ExemploExplorando.pdb
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.AssemblyInfoInputs.cache
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.AssemblyInfo.cs
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.csproj.CoreCompileInputs.cache
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.dll
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\refint\ExemploExplorando.dll
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.pdb
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.genruntimeconfig.cache
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ref\ExemploExplorando.dll
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploE.B7F01285.Up2Date
