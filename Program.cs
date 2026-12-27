@@ -1,12 +1,9 @@
 ﻿using ExemploExplorando.Models;
 
-Pessoa p1 = new Pessoa();
-p1.Nome = "Patrícia";
-p1.Sobrenome = "Gheller";
+Pessoa p1 = new Pessoa("Super", "Mario");
 
-Pessoa p2 = new Pessoa();
-p2.Nome = "Andressa";
-p2.Sobrenome = "Da Silva Gheller";
+Pessoa p2 = new Pessoa("Princesa", "Peach");
+
 
 Curso cursoDeIngles = new Curso();
 cursoDeIngles.Nome = "Ingles";
