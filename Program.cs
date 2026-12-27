@@ -1,8 +1,8 @@
 ﻿using ExemploExplorando.Models;
 
-Pessoa p1 = new Pessoa("Super", "Mario");
+Pessoa p1 = new Pessoa(nome: "Super", sobrenome: "Mario");
 
-Pessoa p2 = new Pessoa("Princesa", "Peach");
+Pessoa p2 = new Pessoa(nome: "Princesa", sobrenome: "Peach");
 
 
 Curso cursoDeIngles = new Curso();
