@@ -14,3 +14,4 @@ D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.pdb
 D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.genruntimeconfig.cache
 D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ref\ExemploExplorando.dll
 D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploE.B7F01285.Up2Date
+D:\Projetos\ExemploExplorando\obj\Debug\net11.0\ExemploExplorando.sourcelink.json
