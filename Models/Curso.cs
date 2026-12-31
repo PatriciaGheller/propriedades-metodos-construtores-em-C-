@@ -29,9 +29,11 @@ namespace ExemploExplorando.Models
         public void ListarAlunos()
         {
             Console.WriteLine($"Alunos do curso de: {Nome}");
-            foreach (Pessoa aluno in Alunos)
+
+            for (int Count = 0; Count < Alunos.Count; Count++)
             {
-                Console.WriteLine(aluno.NomeCompleto);
+                string texto = "Nº " + " - " + Alunos[Count].NomeCompleto;
+                Console.WriteLine(texto);   
             }
         }    
     }
