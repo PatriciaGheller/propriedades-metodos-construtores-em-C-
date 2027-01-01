@@ -33,7 +33,7 @@ namespace ExemploExplorando.Models
             for (int Count = 0; Count < Alunos.Count; Count++)
             {
                 //string texto = "Nº " + " - " + Alunos[Count].NomeCompleto;
-                string texto = $"Nº {Count} - {Alunos[Count].NomeCompleto}";
+                string texto = $"Nº {Count + 1} - {Alunos[Count].NomeCompleto}";
                 Console.WriteLine(texto);   
             }
         }    
